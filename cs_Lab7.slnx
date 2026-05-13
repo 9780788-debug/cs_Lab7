@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="cpp_Lab7/cpp_Lab7.vcxproj" />
+  <Project Path="cs_Lab7/cs_Lab7.csproj" />
+</Solution>
